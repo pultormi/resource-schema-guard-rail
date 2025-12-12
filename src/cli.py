@@ -66,6 +66,7 @@ def main(args_in=None):
             current_schema=collected_schemas[1],
             rules=collected_rules,
         )
+        
         compliance_result = invoke(payload)
 
     if args.json:
